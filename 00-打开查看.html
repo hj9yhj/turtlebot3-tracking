@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurtleBot3 轨迹跟踪实验 · PID / MPC / BC</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#142c43;font:16px/1.68 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}main,header>div{max-width:1140px;padding:0 4%;margin:auto}header{background:#0d2035;color:white;padding:35px 0 36px;border-bottom:4px solid #39ceaf}h1{font-size:clamp(25px,4vw,38px);line-height:1.28;margin:.3em 0}h2{font-size:22px;margin:0 0 12px}header p{margin:0;color:#bed1e2}small{color:#70e3cb;letter-spacing:.12em;font-weight:bold}section{padding:26px 0;border-bottom:1px solid #cddae5}.hero,.screens{display:grid;grid-template-columns:1.85fr 1fr;gap:30px;align-items:center}video,img{display:block;width:100%;border-radius:9px}video{background:#091320;aspect-ratio:16/9}.screens{grid-template-columns:1fr 1.32fr;align-items:start}a{color:#006b62;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}aside a{display:block;padding:10px 0;border-bottom:1px solid #d4dee6}aside a b{float:right;color:#45637b;font:14px/1.8 system-ui}aside p,figcaption,footer,.hint{font-size:14px;color:#49627b}aside p{margin:12px 0 0}figure{margin:0}figcaption{padding-top:6px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:9px 12px;text-align:right;border-bottom:1px solid #dae3eb}th{background:#e5ecf5}td:first-child,th:first-child{text-align:left}.data{overflow:auto}nav{display:flex;gap:8px 22px;flex-wrap:wrap;margin-top:12px;font-size:15px}nav a{border-bottom:1px solid #8cafab}p{margin:8px 0}code,kbd{background:#e1e9f1;border-radius:4px;padding:2px 6px;font:15px monospace}footer{padding:22px 0 32px}button{cursor:pointer;background:none;border:0;color:#006b62;font:inherit;font-weight:600;padding:0}button:hover{text-decoration:underline}
+@media(max-width:780px){.hero,.screens{grid-template-columns:1fr;gap:16px}th,td{white-space:nowrap;padding:8px}header{padding:22px 0}body{font-size:15px}}
+</style></head>
+<body><header><div><small>TURTLEBOT3 BURGER　 /　 轨迹跟踪仿真</small><h1>差速机器人轨迹跟踪对比</h1><p>PID 前瞻点反馈　 ·　 MPC 模型预测控制　 ·　 BC 行为克隆与闭环微调</p></div></header>
+<main><section><div class="hero"><video id="film" controls preload="metadata" poster="docs/demo-comparison.png" src="docs/demo.mp4">请打开 docs/demo.mp4。</video>
+<aside><h2>项目材料</h2>
+<a href="README.md"><b>说明</b>配置与运行步骤</a>
+<a href="results/gazebo/summary.csv"><b>CSV</b>正式实验汇总</a>
+
+
+<a href="docs/demo.mp4"><b>MP4　04:21</b>打开字幕视频</a>
+<a href="项目说明.md"><b>Markdown</b>项目说明</a>
+
+</aside></div>
+<nav aria-label="跳转到视频章节"><button data-sec="11">00:11　Gazebo</button><button data-sec="34">00:34　路径设置</button><button data-sec="42">00:42　三算法同屏</button><button data-sec="95">01:35　实验回放</button><button data-sec="221">03:41　结果汇总</button><button data-sec="247">04:07　结论</button></nav>
+<p class="hint">点击时间跳转。浏览器无法播放时，用本地播放器打开 docs/demo.mp4。</p></section>
+<section><h2>45次 Gazebo 正式实验</h2>
+<p>三种算法都跑完了直线、90° 左弯和 S 形的 15个工况。每条路线有 5种起步状态，每个组合运行一次，速度为 0.15m/s，控制频率为 20Hz。</p>
+<div class="data"><table><thead><tr><th>控制器</th><th>到达次数</th><th>横向 RMSE（mm）</th><th>单步平均（μs）</th><th>单步 P95（μs）</th></tr></thead><tbody><tr><td>PID</td><td>15 / 15</td><td>21.153</td><td>1.21</td><td>1.87</td></tr><tr><td>MPC</td><td>15 / 15</td><td>13.286</td><td>283.88</td><td>717.91</td></tr><tr><td>BC</td><td>15 / 15</td><td>13.210</td><td>7.17</td><td>10.54</td></tr></tbody></table></div>
+<p>相对 PID，MPC 与 BC 的平均横向误差分别降低 37.19% 和 37.55%。BC 平均每步计算耗时约为 MPC 的 2.53%。两者的平均误差只差 0.076mm，仍需重复实验确认差异是否稳定。</p>
+<nav><a href="results/gazebo/summary.csv">分组汇总 CSV</a><a href="results/gazebo/trials.csv">45次记录 CSV</a><a href="results/optimization/pairs.csv">15组配对 CSV</a><a href="results/optimization/comparison.png">版本对比图</a></nav>
+<p class="hint">汇总表和逐次记录中的 rmse 以米为单位。上表换算成毫米后按每种算法的 15次结果等权平均。</p></section>
+<section><h2>现场演示</h2><p>在装好依赖的 Ubuntu 22.04 中，进入含有 demo.sh 的目录，运行 <code>bash demo.sh</code>。先选直线左偏 15cm 观察回线，再选居中左弯比较转向时机。</p>
+<div class="screens"><figure><a href="docs/uturn.png"><img src="docs/uturn.png" alt="U 形路线设置"></a><figcaption>四条路线均可调参。U 形用于扩展演示。</figcaption></figure><figure><a href="docs/demo-comparison.png"><img src="docs/demo-comparison.png" alt="S 形路线同屏演示"></a><figcaption>单次 S 形左偏 15cm。橙线为参考路径，实际轨迹来自各自的 /odom。</figcaption></figure></div>
+<p>初始偏移可设为 −50 至 +50cm。新版演示中，横向偏差的绝对值超过 60cm 才触发偏离停车。原正式实验使用 50cm 保护阈值。演示和边界测试均单独保存。</p>
+<p>仿真时双击任一轨迹图打开对应的 Gazebo，按 <kbd>Q</kbd> 返回。按 <kbd>P</kbd> 修改参数，按 <kbd>F11</kbd> 切换全屏，结束后按 <kbd>R</kbd> 重跑，按 <kbd>Esc</kbd> 退出。</p>
+<nav><a href="README.md">安装与复现</a><a href="docs/verification.md">复现核验</a><a href="results/demo/20261219-220810-588775/summary.csv">同屏实录数据</a></nav></section>
+<footer>TurtleBot3 Burger　/　ROS 2 Humble　/　Gazebo Classic　 ·　 2026年12月19日</footer></main>
+<script>
+const film=document.getElementById('film');
+document.querySelectorAll('button[data-sec]').forEach(btn=>btn.onclick=()=>{film.currentTime=Number(btn.dataset.sec);film.play().catch(()=>{});film.scrollIntoView({block:'center'});});
+</script></body></html>

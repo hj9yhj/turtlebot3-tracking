@@ -1,0 +1,38 @@
+[INFO] [launch]: All log files can be found below /home/robot/.ros/log/2026-12-18-14-06-25-827590-robot-125455
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gzserver-1]: process started with pid [125477]
+[INFO] [robot_state_publisher-2]: process started with pid [125480]
+[INFO] [spawn_entity.py-3]: process started with pid [125482]
+[INFO] [tracker-4]: process started with pid [125484]
+[robot_state_publisher-2] [INFO] [1797573986.131578401] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1797573986.131646234] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1797573986.131651907] [robot_state_publisher]: got segment base_scan
+[robot_state_publisher-2] [INFO] [1797573986.131662605] [robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-2] [INFO] [1797573986.131666106] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-2] [INFO] [1797573986.131669261] [robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-2] [INFO] [1797573986.131678101] [robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-3] [INFO] [1797573986.458436420] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1797573986.458728227] [spawn_entity]: Loading entity XML from file /opt/ros/humble/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
+[spawn_entity.py-3] [INFO] [1797573986.459426590] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1797573986.459627432] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1797573986.962976962] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1797573987.098228060] [turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-3] [INFO] [1797573987.274408022] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [burger]
+[gzserver-1] [INFO] [1797573987.300186734] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1797573987.300244918] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797573987.301501192] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1797573987.303672535] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1797573987.305727957] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1797573987.313526135] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797573987.313556968] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 125482]
+[tracker-4] [INFO] [1797573999.042839922] [tracker]: mpc ended: goal (23.250 s)
+[INFO] [tracker-4]: process has finished cleanly [pid 125484]
+[INFO] [launch]: process[tracker-4] was required: shutting down launched system
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[robot_state_publisher-2] [INFO] [1797573999.349938708] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 125480]
+[INFO] [gzserver-1]: process has finished cleanly [pid 125477]

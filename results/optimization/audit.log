@@ -1,0 +1,12 @@
+/home/robot/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+Verified all frozen hashes, protocols, 4 x 45 goals and 15 unchanged offline PID traces.
+BC lower / equal / higher 10 0 5
+Period anomalies [('pid', 'turn', 'left', '1'), ('pid', 'sine', 'center', '2')]
+BC vs MPC (mm) [ 4.80991481e-05 -1.42272538e-01  1.54108837e-02 -1.20715364e-01
+ -1.51874152e-01  3.09295220e-02  4.22888366e-02 -8.62083076e-02
+ -1.36080964e-01 -1.77435317e-01  2.05818236e-02 -7.53391094e-02
+ -4.46380494e-02 -1.42697723e-01 -1.71360308e-01]
+pid {'success': 15.0, 'total': 15.0, 'pairs': 15.0, 'rmse': 0.021153083123052144, 'mae': 0.012720046081526309, 'peak': 0.06972716511074353, 'seconds': 25.574, 'mean_dw': 0.002459857677621006, 'active': 0.009955807395151473, 'clipped': 0.009955807395151473, 'outside': 0.005609830443785452, 'mean_us': 1.210105448383733, 'p95_us': 1.8728999999999998, 'over50ms': 0.0}
+mpc {'success': 15.0, 'total': 15.0, 'pairs': 15.0, 'rmse': 0.013286329158661118, 'mae': 0.0036461306450555667, 'peak': 0.06332120556372998, 'seconds': 25.753333333333337, 'mean_dw': 0.003798138360274651, 'active': 0.023904796445678705, 'clipped': 0.0, 'outside': 0.0051580286809387345, 'mean_us': 283.88406769350246, 'p95_us': 717.906, 'over50ms': 0.0}
+bc {'success': 15.0, 'total': 15.0, 'pairs': 15.0, 'rmse': 0.013210371647504944, 'mae': 0.003563708038629583, 'peak': 0.06302398293269114, 'seconds': 25.75666666666667, 'mean_dw': 0.0037460384330821874, 'active': 0.022337518618908273, 'clipped': 0.022337518618908273, 'outside': 0.007094338991825892, 'mean_us': 7.172510806263751, 'p95_us': 10.54, 'over50ms': 0.0}

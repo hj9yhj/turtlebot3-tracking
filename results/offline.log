@@ -1,0 +1,91 @@
+pid_line_center,521,goal,0
+pid_line_center goal 522
+mpc_line_center,521,goal,0
+mpc_line_center goal 522
+bc_line_center,521,goal,4.66758e-10
+bc_line_center goal 522
+pid_line_left,523,goal,0.0360218
+pid_line_left goal 524
+mpc_line_left,526,goal,0.0306301
+mpc_line_left goal 527
+bc_line_left,526,goal,0.0305985
+bc_line_left goal 527
+pid_line_right,523,goal,0.0360218
+pid_line_right goal 524
+mpc_line_right,526,goal,0.0306301
+mpc_line_right goal 527
+bc_line_right,526,goal,0.0305971
+bc_line_right goal 527
+pid_line_ccw,521,goal,0.00276435
+pid_line_ccw goal 522
+mpc_line_ccw,521,goal,0.00145254
+mpc_line_ccw goal 522
+bc_line_ccw,521,goal,0.00132644
+bc_line_ccw goal 522
+pid_line_cw,521,goal,0.00276435
+pid_line_cw goal 522
+mpc_line_cw,521,goal,0.00145254
+mpc_line_cw goal 522
+bc_line_cw,521,goal,0.00128256
+bc_line_cw goal 522
+pid_turn_center,459,goal,0.0153832
+pid_turn_center goal 460
+mpc_turn_center,463,goal,0.000114187
+mpc_turn_center goal 464
+bc_turn_center,463,goal,0.000190143
+bc_turn_center goal 464
+pid_turn_left,461,goal,0.0413911
+pid_turn_left goal 462
+mpc_turn_left,468,goal,0.0324691
+mpc_turn_left goal 469
+bc_turn_left,469,goal,0.0324014
+bc_turn_left goal 470
+pid_turn_right,461,goal,0.0412461
+pid_turn_right goal 462
+mpc_turn_right,468,goal,0.0324691
+mpc_turn_right goal 469
+bc_turn_right,469,goal,0.0323999
+bc_turn_right goal 470
+pid_turn_ccw,459,goal,0.0155952
+pid_turn_ccw goal 460
+mpc_turn_ccw,463,goal,0.00154488
+mpc_turn_ccw goal 464
+bc_turn_ccw,463,goal,0.00141985
+bc_turn_ccw goal 464
+pid_turn_cw,459,goal,0.0157164
+pid_turn_cw goal 460
+mpc_turn_cw,463,goal,0.00154488
+mpc_turn_cw goal 464
+bc_turn_cw,463,goal,0.00137377
+bc_turn_cw goal 464
+pid_sine_center,546,goal,0.0112224
+pid_sine_center goal 547
+mpc_sine_center,549,goal,1.11423e-05
+mpc_sine_center goal 550
+bc_sine_center,549,goal,9.81822e-05
+bc_sine_center goal 550
+pid_sine_left,550,goal,0.0359754
+pid_sine_left goal 551
+mpc_sine_left,554,goal,0.0298872
+mpc_sine_left goal 555
+bc_sine_left,555,goal,0.0298064
+bc_sine_left goal 556
+pid_sine_right,547,goal,0.0378071
+pid_sine_right goal 548
+mpc_sine_right,554,goal,0.0298072
+mpc_sine_right goal 555
+bc_sine_right,554,goal,0.0297983
+bc_sine_right goal 555
+pid_sine_ccw,546,goal,0.0112374
+pid_sine_ccw goal 547
+mpc_sine_ccw,549,goal,0.00141676
+mpc_sine_ccw goal 550
+bc_sine_ccw,549,goal,0.00130276
+bc_sine_ccw goal 550
+pid_sine_cw,546,goal,0.0118631
+pid_sine_cw goal 547
+mpc_sine_cw,549,goal,0.00141344
+mpc_sine_cw goal 550
+bc_sine_cw,549,goal,0.00124696
+bc_sine_cw goal 550
+failures: 0

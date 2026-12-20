@@ -1,0 +1,17 @@
+Linux 6.8.0-138-generic x86_64 GNU/Linux
+型号名称：                               Intel(R) Core(TM) i7-14650HX
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+cmake version 4.2.1
+Python 3.10.12
+gazebo	11.10.2+dfsg-1
+python3-colcon-core	0.20.1+upstream-1
+ros-humble-gazebo-ros	3.9.0-1jammy.20261110.093533
+ros-humble-rclcpp	16.0.18-1jammy.20260217.042337
+ros-humble-rviz2	11.2.25-1jammy.20260219.051321
+ros-humble-turtlebot3-gazebo	2.3.8-1jammy.20261110.114008
+matplotlib                           3.10.8
+numpy                                2.2.6
+pillow                               12.0.0
+scipy                                1.15.3
+torch                                2.6.0
+3d9e4b674777b9de28b8b755cf1265c07739101f465d9274804631e8243e3b77  src/course_tracking/model/bc.bin

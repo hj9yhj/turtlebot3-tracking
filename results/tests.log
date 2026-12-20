@@ -1,0 +1,48 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/robot/Projects/mpc/build/offline
+[ 73%] Built target core
+[ 82%] Built target sim
+[ 86%] Building CXX object CMakeFiles/development.dir/home/robot/Projects/mpc/scripts/development.cpp.o
+[ 95%] Built target check_tracking
+[100%] Linking CXX executable development
+[100%] Built target development
+Test project /home/robot/Projects/mpc/build/offline
+    Start 1: geometry
+1/6 Test #1: geometry .........................   Passed    0.00 sec
+    Start 2: pid
+2/6 Test #2: pid ..............................   Passed    0.00 sec
+    Start 3: mpc
+3/6 Test #3: mpc ..............................   Passed    0.00 sec
+    Start 4: fault
+4/6 Test #4: fault ............................   Passed    0.00 sec
+    Start 5: goal
+5/6 Test #5: goal .............................   Passed    0.00 sec
+    Start 6: closed_loop
+6/6 Test #6: closed_loop ......................   Passed    0.14 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   0.15 sec
+Passed split, normalization, MSE, C/NumPy comparison and 40 closed loops. Max |C-NumPy| = 4.4703484e-07
+Starting >>> course_tracking
+Finished <<< course_tracking [0.27s]
+
+Summary: 1 package finished [0.45s]
+Starting >>> course_tracking
+Finished <<< course_tracking [0.53s]
+
+Summary: 1 package finished [0.73s]
+Summary: 6 tests, 0 errors, 0 failures, 0 skipped
+/home/robot/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+{'mode': 'pid', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.02100064056295055, 'mae': 0.012690676855873663, 'peak': 0.06979843730930665, 'seconds': 25.47666666666667, 'mean_dw': 0.0022524180784956704, 'active': 0.00788259832530597, 'clipped': 0.00788259832530597, 'outside': 0.0046016518777574475, 'mean_us': 0.19041789873086484, 'p95_us': np.float64(0.274), 'over50ms': 0}
+{'mode': 'mpc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.012989543261094692, 'mae': 0.0035453903766568284, 'peak': 0.06338040793490851, 'seconds': 25.649999999999995, 'mean_dw': 0.00343386094845935, 'active': 0.020801636503464848, 'clipped': 0.0, 'outside': 0.005871465940648244, 'mean_us': 170.2355329434698, 'p95_us': np.float64(397.8699999999994), 'over50ms': 0}
+{'mode': 'bc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.012922824307846692, 'mae': 0.0035060529565210893, 'peak': 0.06312457230462844, 'seconds': 25.66, 'mean_dw': 0.0034812479868885607, 'active': 0.01956593474254373, 'clipped': 0.01956593474254373, 'outside': 0.006225882478048779, 'mean_us': 2.7189420628734733, 'p95_us': np.float64(3.95415), 'over50ms': 0}
+BC - MPC (m) -6.671895324799997e-05 MPC / BC time 62.610945362902996
+/home/robot/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+{'mode': 'pid', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.021153083123052144, 'mae': 0.012720046081526309, 'peak': 0.06972716511074353, 'seconds': 25.574, 'mean_dw': 0.002459857677621006, 'active': 0.009955807395151473, 'clipped': 0.009955807395151473, 'outside': 0.005609830443785452, 'mean_us': 1.210105448383733, 'p95_us': np.float64(1.8728999999999998), 'over50ms': 0}
+{'mode': 'mpc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.013286329158661118, 'mae': 0.0036461306450555667, 'peak': 0.06332120556372998, 'seconds': 25.753333333333337, 'mean_dw': 0.003798138360274651, 'active': 0.023904796445678705, 'clipped': 0.0, 'outside': 0.0051580286809387345, 'mean_us': 283.88406769350246, 'p95_us': np.float64(717.906), 'over50ms': 0}
+{'mode': 'bc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.013210371647504944, 'mae': 0.003563708038629583, 'peak': 0.06302398293269114, 'seconds': 25.75666666666667, 'mean_dw': 0.0037460384330821874, 'active': 0.022337518618908273, 'clipped': 0.022337518618908273, 'outside': 0.007094338991825892, 'mean_us': 7.172510806263751, 'p95_us': np.float64(10.54), 'over50ms': 0}
+BC - MPC (m) -7.595751115617444e-05 MPC / BC time 39.57945486057499

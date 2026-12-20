@@ -1,0 +1,17 @@
+.deps/
+build/
+install/
+log/
+__pycache__/
+.ruff_cache/
+run.csv
+*.zip
+
+# Keep personal course documents outside the published project.
+*.docx
+*.doc
+*.pdf
+*.pptx
+~$*
+.env
+.env.*

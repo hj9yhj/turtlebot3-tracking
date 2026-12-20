@@ -1,0 +1,2 @@
+case,version,t,stamp,age,x,y,yaw,s,length,ref_x,ref_y,ref_yaw,goal_dist,ey,epsi,v,raw,w,dw,us,status,iterations,reason
+single,1,0,0.243,0.007,-5.20064803414e-07,1.58762438205e-10,8.05162440276e-09,0,4,-5.20064803414e-07,1.58762438205e-10,8.05162440276e-09,4,0,0,0,0,0,0,0,0,0,invalid_model

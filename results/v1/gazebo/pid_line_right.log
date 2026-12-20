@@ -1,0 +1,42 @@
+[INFO] [launch]: All log files can be found below /home/robot/.ros/log/2026-12-18-14-05-10-367145-robot-99493
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gzserver-1]: process started with pid [99523]
+[INFO] [robot_state_publisher-2]: process started with pid [99525]
+[INFO] [spawn_entity.py-3]: process started with pid [99527]
+[INFO] [tracker-4]: process started with pid [99529]
+[robot_state_publisher-2] [INFO] [1797573910.635831795] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1797573910.635896358] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1797573910.635902615] [robot_state_publisher]: got segment base_scan
+[robot_state_publisher-2] [INFO] [1797573910.635907361] [robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-2] [INFO] [1797573910.635911151] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-2] [INFO] [1797573910.635914521] [robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-2] [INFO] [1797573910.635917767] [robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-3] [INFO] [1797573910.996293348] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1797573910.997193456] [spawn_entity]: Loading entity XML from file /opt/ros/humble/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
+[spawn_entity.py-3] [INFO] [1797573910.998538346] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1797573910.999209482] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1797573911.506436318] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1797573911.662164873] [turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-3] [INFO] [1797573911.734341052] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [burger]
+[gzserver-1] [INFO] [1797573911.845412700] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1797573911.845447983] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797573911.846160533] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1797573911.847537599] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1797573911.849201767] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1797573911.855900125] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797573911.855923732] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 99527]
+[tracker-4] [INFO] [1797573925.097257028] [tracker]: pid ended: goal (26.250 s)
+[INFO] [tracker-4]: process has finished cleanly [pid 99529]
+[INFO] [launch]: process[tracker-4] was required: shutting down launched system
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[robot_state_publisher-2] [INFO] [1797573925.404327341] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[gzserver-1] terminate called after throwing an instance of 'boost::wrapexcept<boost::thread_resource_error>'
+[gzserver-1]   what():  boost thread: trying joining itself: Resource deadlock avoided
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 99525]
+[ERROR] [gzserver-1]: process[gzserver-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [gzserver-1]: sending signal 'SIGTERM' to process[gzserver-1]
+[ERROR] [gzserver-1]: process has died [pid 99523, exit code -6, cmd 'gzserver /home/robot/Projects/mpc/results/gazebo/empty.world -slibgazebo_ros_init.so -slibgazebo_ros_factory.so -slibgazebo_ros_force_system.so --ros-args --params-file /home/robot/Projects/mpc/install/course_tracking/share/course_tracking/config/clock.yaml --'].

@@ -1,0 +1,8 @@
+numpy==2.2.6
+matplotlib==3.10.8
+Pillow>=9
+# Only needed when retraining the network
+torch==2.6.0
+# Only needed to regenerate the embedded QP solver
+scipy>=1.10
+osqp==1.0.5

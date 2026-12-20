@@ -1,0 +1,43 @@
+[INFO] [launch]: All log files can be found below /home/robot/.ros/log/2026-12-18-19-18-39-571932-robot-226673
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gzserver-1]: process started with pid [226867]
+[INFO] [robot_state_publisher-2]: process started with pid [226869]
+[INFO] [spawn_entity.py-3]: process started with pid [226871]
+[INFO] [tracker-4]: process started with pid [226873]
+[robot_state_publisher-2] [INFO] [1797592720.007834749] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1797592720.007903344] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1797592720.007909533] [robot_state_publisher]: got segment base_scan
+[robot_state_publisher-2] [INFO] [1797592720.007913162] [robot_state_publisher]: got segment caster_back_link
+[robot_state_publisher-2] [INFO] [1797592720.007916539] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-2] [INFO] [1797592720.007919778] [robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-2] [INFO] [1797592720.007922851] [robot_state_publisher]: got segment wheel_right_link
+[spawn_entity.py-3] [INFO] [1797592720.328288299] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1797592720.328569480] [spawn_entity]: Loading entity XML from file /opt/ros/humble/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
+[spawn_entity.py-3] [INFO] [1797592720.329210018] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1797592720.329408765] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1797592720.832688970] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [INFO] [1797592721.003460620] [turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-3] [INFO] [1797592721.128900610] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [burger]
+[gzserver-1] [INFO] [1797592721.139987106] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.160000m]
+[gzserver-1] [INFO] [1797592721.140023577] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797592721.140728988] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1797592721.142968604] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1797592721.145714116] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1797592721.154076048] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797592721.154101770] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 226871]
+[tracker-4] [INFO] [1797592732.803187328] [tracker]: pid ended: goal (23.150 s)
+[INFO] [tracker-4]: process has finished cleanly [pid 226873]
+[INFO] [launch]: process[tracker-4] was required: shutting down launched system
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[robot_state_publisher-2] [INFO] [1797592733.113412245] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 226869]
+[ERROR] [gzserver-1]: process[gzserver-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [gzserver-1]: sending signal 'SIGTERM' to process[gzserver-1]
+[gzserver-1] [INFO] [1797592738.119744619] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [gzserver-1]: process[gzserver-1] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[INFO] [gzserver-1]: sending signal 'SIGKILL' to process[gzserver-1]
+[ERROR] [gzserver-1]: process has died [pid 226867, exit code -9, cmd 'gzserver /home/robot/Projects/mpc/results/gazebo/empty.world -slibgazebo_ros_init.so -slibgazebo_ros_factory.so -slibgazebo_ros_force_system.so --ros-args --params-file /home/robot/Projects/mpc/install/course_tracking/share/course_tracking/config/clock.yaml --'].

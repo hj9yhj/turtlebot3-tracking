@@ -1,0 +1,45 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/robot/Projects/mpc/build/offline
+[ 80%] Built target core
+[ 90%] Built target check_tracking
+[100%] Built target sim
+Test project /home/robot/Projects/mpc/build/offline
+    Start 1: geometry
+1/6 Test #1: geometry .........................   Passed    0.00 sec
+    Start 2: pid
+2/6 Test #2: pid ..............................   Passed    0.00 sec
+    Start 3: mpc
+3/6 Test #3: mpc ..............................   Passed    0.00 sec
+    Start 4: fault
+4/6 Test #4: fault ............................   Passed    0.00 sec
+    Start 5: goal
+5/6 Test #5: goal .............................   Passed    0.00 sec
+    Start 6: closed_loop
+6/6 Test #6: closed_loop ......................   Passed    0.04 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   0.05 sec
+Passed split, normalization, MSE, C/NumPy comparison and 40 closed loops. Max |C-NumPy| = 1.1920929e-07
+Starting >>> course_tracking
+Finished <<< course_tracking [0.24s]
+
+Summary: 1 package finished [0.42s]
+Starting >>> course_tracking
+Finished <<< course_tracking [0.44s]
+
+Summary: 1 package finished [0.64s]
+Summary: 6 tests, 0 errors, 0 failures, 0 skipped
+/home/robot/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+{'mode': 'pid', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.02100064056295055, 'mae': 0.012690676855873663, 'peak': 0.06979843730930665, 'seconds': 25.47666666666667, 'mean_dw': 0.0022524180784956704, 'active': 0.00788259832530597, 'clipped': 0.00788259832530597, 'outside': 0.0046016518777574475, 'mean_us': 0.183353264424964, 'p95_us': np.float64(0.24689999999999962), 'over50ms': 0}
+{'mode': 'mpc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.02623837522839397, 'mae': 0.019532739411879853, 'peak': 0.0644635329227393, 'seconds': 25.563333333333333, 'mean_dw': 0.001249494115009022, 'active': 0.0, 'clipped': 0.0, 'outside': 0.0, 'mean_us': 59.46057399921763, 'p95_us': np.float64(102.0612), 'over50ms': 0}
+{'mode': 'bc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.026347421600254623, 'mae': 0.019625489894576482, 'peak': 0.06471116052652086, 'seconds': 25.566666666666666, 'mean_dw': 0.0012594518959559082, 'active': 0.0, 'clipped': 0.0, 'outside': 0.0, 'mean_us': 2.718175880052151, 'p95_us': np.float64(4.271), 'over50ms': 0}
+BC - MPC (m) 0.00010904637186065144 MPC / BC time 21.875175346665504
+/home/robot/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+{'mode': 'pid', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.021144173924002856, 'mae': 0.012715977410589874, 'peak': 0.06972836762520208, 'seconds': 25.57333333333333, 'mean_dw': 0.002462279839557049, 'active': 0.009806859851085557, 'clipped': 0.009806859851085557, 'outside': 0.005609830443785452, 'mean_us': 1.358479796663191, 'p95_us': np.float64(2.0933499999999996), 'over50ms': 0}
+{'mode': 'mpc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.026139189836236098, 'mae': 0.019420753061719618, 'peak': 0.06423691003709002, 'seconds': 25.65666666666667, 'mean_dw': 0.0013820346705792094, 'active': 0.0, 'clipped': 0.0, 'outside': 0.0, 'mean_us': 99.22725451474601, 'p95_us': np.float64(167.9864), 'over50ms': 0}
+{'mode': 'bc', 'route': 'all', 'success': 15, 'total': 15, 'pairs': 15, 'rmse': 0.026245705631760995, 'mae': 0.019519758987318885, 'peak': 0.0644638578723082, 'seconds': 25.666666666666668, 'mean_dw': 0.0013966476529123583, 'active': 0.0, 'clipped': 0.0, 'outside': 0.0, 'mean_us': 6.907393766233766, 'p95_us': np.float64(11.055149999999998), 'over50ms': 0}
+BC - MPC (m) 0.00010651579552489743 MPC / BC time 14.365368165314447

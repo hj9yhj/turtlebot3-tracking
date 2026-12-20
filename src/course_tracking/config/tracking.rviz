@@ -1,0 +1,39 @@
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: odom
+    Background Color: 20; 29; 44
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 0.5
+      Plane Cell Count: 28
+    - Class: rviz_default_plugins/Path
+      Name: Reference
+      Enabled: true
+      Color: 250; 175; 70
+      Line Style: Billboards
+      Line Width: 0.035
+      Topic:
+        Value: /reference_path
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/Path
+      Name: Actual
+      Enabled: true
+      Color: 30; 216; 218
+      Line Style: Billboards
+      Line Width: 0.015
+      Offset: {X: 0, Y: 0, Z: 0.02}
+      Topic:
+        Value: /actual_path
+        Durability Policy: Transient Local
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 135
+      X: 1.6
+      Y: -0.25
+Window Geometry:
+  Width: 1180
+  Height: 850
